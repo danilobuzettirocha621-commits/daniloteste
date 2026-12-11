@@ -1,0 +1,5 @@
+{
+  "menu_bg": {
+    "sounds": [ { "name": "danilo:menu_bg", "stream": true } ]
+  }
+}
